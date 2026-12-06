@@ -39,7 +39,9 @@ dependencies:
   supabase_flutter: ^2.12.4
   get_it: ^9.2.1
   file_picker: ^11.0.2
-  spreadsheet_decoder: ^2.3.0 
+  spreadsheet_decoder: ^2.3.0
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
   flutter_bloc: ^9.1.1
   equatable: ^2.0.8
   bloc: ^9.1.0 

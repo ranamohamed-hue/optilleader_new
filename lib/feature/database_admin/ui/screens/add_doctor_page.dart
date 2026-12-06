@@ -1947,8 +1947,8 @@ class _AddDoctorPageState extends State<AddDoctorPage> {
         ),
         child: Text(
           isEditing
-              ? "add_doctor.save_changes ".tr()
-              : "add_doctor.title ".tr(),
+              ? "add_doctor.save_changes".tr()
+              : "add_doctor.title".tr(),
           style: AppTextStyles.titleMedium.copyWith(
             color: Colors.white,
             fontWeight: FontWeight.bold,

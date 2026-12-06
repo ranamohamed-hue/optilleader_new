@@ -6,6 +6,7 @@ import 'package:go_router/go_router.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:optialeader/core/routing/routes.dart';
+import 'package:optialeader/core/services/export_users_to_excel.dart';
 import 'package:optialeader/feature/database_admin/data/models/database_admin_model.dart';
 import 'package:optialeader/feature/database_admin/logic/database_admin_data/database_admin_state.dart';
 import 'package:optialeader/feature/database_admin/logic/database_admin_data/databse_admin_cubit.dart';
@@ -15,6 +16,7 @@ import 'package:optialeader/feature/notification/logic/app_notification_cubit.da
 import 'package:optialeader/feature/notification/ui/notification_page.dart';
 import 'package:optialeader/feature/setting/ui/setting.dart';
 import 'package:optialeader/feature/database_admin/ui/widgets/bluk_import_button.dart';
+import 'package:optialeader/feature/database_admin/ui/widgets/ExportUsersButton.dart';
 
 class DatabaseAdminDashboard extends StatefulWidget {
   const DatabaseAdminDashboard({super.key});
@@ -410,6 +412,10 @@ class _HomeTab extends StatelessWidget {
                             ),
 
                             const BulkImportActionCard(),
+                            const ExportUsersByRoleButton(
+                              collectionName: 'users',
+                              roleField: 'role',
+                            ),
                           ],
                         ),
                       ),

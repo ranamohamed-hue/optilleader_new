@@ -25,6 +25,15 @@
     "no_file_selected": "لم يتم اختيار أي ملف",
     "cannot_read_file": "تعذر قراءة بيانات الملف المختار",
     "empty_or_invalid_excel": "ملف الإكسل فارغ أو غير صالح",
-    "import_failed": "فشل استيراد ملف الإكسل"
+    "import_failed": "فشل استيراد ملف الإكسل",
+    "export_by_role_button": "تصدير حسب الوظيفة (Excel)",
+    "export_loading": "جاري التصدير...",
+    "export_success": "تم تصدير الملف بنجاح",
+    "export_failed": "فشل التصدير",
+    "export_no_data": "لا توجد بيانات للتصدير",
+    "export_workbook_error": "تعذر توليد ملف Excel",
+    "export_share_text": "ملف بيانات المستخدمين مقسّم حسب الوظيفة",
+    "role_unspecified": "غير محدد"
+
   }
 }
