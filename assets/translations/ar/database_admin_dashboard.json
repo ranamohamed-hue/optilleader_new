@@ -18,6 +18,13 @@
     "settings": "الإعدادات",
     "welcome_title": "أهلاً بك!",
     "welcome_message": "يسعدنا انضمامك لمنصة OptiLeader.\nيمكنك البدء في استكشاف الميزات الخاصة بك من القائمة.",
-    "lets_start": "لنبدأ!"
+    "lets_start": "لنبدأ!",
+    "import_excel": "استيراد بيانات من Excel",
+    "importing_excel": "جاري استيراد ملف Excel...",
+    "import_success_summary": "تم رفع {total} مستخدم بنجاح (دكاترة: {doctors}، موظفين: {employees}، محكمين: {judges})",
+    "no_file_selected": "لم يتم اختيار أي ملف",
+    "cannot_read_file": "تعذر قراءة بيانات الملف المختار",
+    "empty_or_invalid_excel": "ملف الإكسل فارغ أو غير صالح",
+    "import_failed": "فشل استيراد ملف الإكسل"
   }
 }

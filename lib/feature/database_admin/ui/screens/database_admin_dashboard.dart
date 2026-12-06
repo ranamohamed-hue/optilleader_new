@@ -14,6 +14,7 @@ import 'package:optialeader/feature/database_admin/routing/database_admin_routes
 import 'package:optialeader/feature/notification/logic/app_notification_cubit.dart';
 import 'package:optialeader/feature/notification/ui/notification_page.dart';
 import 'package:optialeader/feature/setting/ui/setting.dart';
+import 'package:optialeader/feature/database_admin/ui/widgets/bluk_import_button.dart';
 
 class DatabaseAdminDashboard extends StatefulWidget {
   const DatabaseAdminDashboard({super.key});
@@ -106,21 +107,19 @@ class _DatabaseAdminDashboardState extends State<DatabaseAdminDashboard> {
     );
   }
 
-
-
   @override
   Widget build(BuildContext context) {
     final tabs = [
-    const _HomeTab(),
-    const _NotificationsTab(),
-    _SettingsTab(
-      onBack: () {
-        setState(() {
-          _currentIndex = 0;
-        });
-      },
-    ),
-  ];
+      const _HomeTab(),
+      const _NotificationsTab(),
+      _SettingsTab(
+        onBack: () {
+          setState(() {
+            _currentIndex = 0;
+          });
+        },
+      ),
+    ];
     print("DatabaseAdminDashboard build");
     return Scaffold(
       body: IndexedStack(index: _currentIndex, children: tabs),
@@ -331,7 +330,7 @@ class _HomeTab extends StatelessWidget {
                                   Colors.blue,
                                   'doctor',
                                 ),
-                                SizedBox(width:50),
+                                SizedBox(width: 50),
                                 _buildStatCard(
                                   context,
                                   "dashboard.judges".tr(),
@@ -340,7 +339,6 @@ class _HomeTab extends StatelessWidget {
                                   colorScheme.secondary,
                                   'judge',
                                 ),
-                               
                               ],
                             ),
                             SizedBox(height: 10.h),
@@ -355,7 +353,7 @@ class _HomeTab extends StatelessWidget {
                                   Colors.green,
                                   'admin',
                                 ),
-                                SizedBox(width: 50,),
+                                SizedBox(width: 50),
                                 _buildStatCard(
                                   context,
                                   "dashboard.employees".tr(),
@@ -408,8 +406,10 @@ class _HomeTab extends StatelessWidget {
                               "dashboard.add_employee".tr(),
                               Icons.badge,
                               Colors.orange,
-                              Routes.addEmployeePage, 
+                              Routes.addEmployeePage,
                             ),
+
+                            const BulkImportActionCard(),
                           ],
                         ),
                       ),
@@ -532,9 +532,7 @@ class _NotificationsTab extends StatelessWidget {
 class _SettingsTab extends StatelessWidget {
   final VoidCallback onBack;
 
-  const _SettingsTab({
-    required this.onBack,
-  });
+  const _SettingsTab({required this.onBack});
 
   @override
   Widget build(BuildContext context) {
@@ -548,10 +546,6 @@ class _SettingsTab extends StatelessWidget {
       );
     }
 
-    return const Scaffold(
-      body: Center(
-        child: CircularProgressIndicator(),
-      ),
-    );
+    return const Scaffold(body: Center(child: CircularProgressIndicator()));
   }
 }

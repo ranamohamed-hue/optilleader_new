@@ -39,6 +39,7 @@ dependencies:
   supabase_flutter: ^2.12.4
   get_it: ^9.2.1
   file_picker: ^11.0.2
+  spreadsheet_decoder: ^2.3.0 
   flutter_bloc: ^9.1.1
   equatable: ^2.0.8
   bloc: ^9.1.0 
@@ -129,3 +130,5 @@ flutter_launcher_icons:
    ios: true
    image_path: "assets/images/logoscreen.jpeg"
    min_sdk_android: 21
+dependency_overrides:
+  archive: ^3.6.1

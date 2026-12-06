@@ -18,6 +18,13 @@
     "settings": "Settings",
     "welcome_title": "Welcome!",
     "welcome_message": "We are glad you joined OptiLeader platform.\nYou can start exploring your features from the menu.",
-    "lets_start": "Let's Start!"
+    "lets_start": "Let's Start!",
+   "import_excel": "Import Data from Excel",
+    "importing_excel": "Importing Excel file...",
+    "import_success_summary": "Uploaded {total} users successfully (Doctors: {doctors}, Employees: {employees}, Judges: {judges})",
+    "no_file_selected": "No file selected",
+    "cannot_read_file": "Unable to read selected file data",
+    "empty_or_invalid_excel": "Excel file is empty or invalid",
+    "import_failed": "Failed to import Excel file"
   }
 }
